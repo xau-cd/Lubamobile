@@ -1,0 +1,8 @@
+{
+  "versionCode": 9999,
+  "versionName": "9.9.9-test",
+  "apkUrl": "https://lubamobile.web.app/Luba.apk",
+  "notes": "Test des alertes de mise à jour.",
+  "minVersionCode": 0,
+  "releasedAt": "2026-12-06"
+}
